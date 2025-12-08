@@ -1,0 +1,68 @@
+@font-face {
+    font-family: "iranyekanwebregular";
+    src: url(../vendor/fonts/iranyekanwebregularfanum.woff);
+  }
+  body {
+    background-color: white;
+    direction: rtl;
+    font-size: 16px;
+    background: linear-gradient(140deg, rgba(18, 107, 171, 0.258), rgba(32, 48, 151, 0.176)), url("./../media/images/background.svg");
+    font-family: "IRANYekanWebFn";
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+.vh-100{
+    height: 100vh;
+}
+.forgetpassword-text{
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.icon-eye{
+  cursor: pointer;
+    position: absolute;
+    left: 11px;
+    top: 7px
+}
+
+.error-msg{
+  margin-top:10px;
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff3333;
+}
+
+input[name='email']{direction: ltr;}
+
+input[name='email']::placeholder{
+    direction: rtl;
+    text-align: right;
+  }
+
+button[name='submit']{
+  border-radius: 7px;
+  border: 1px solid #FFF;
+  background: #6c119c;
+  padding-block: 7px;
+  padding-inline: 14px;
+  font-size: 15px;
+  color: white;
+}
+button[name='submit']:hover{
+  background: #5c038c;
+  transition: .3s ease-in-out background;
+}
+
+/*responsive */
+
+@media only screen and (max-width: 576px){
+
+  input[name='password'],input[name='email'],::placeholder{
+    font-size:13px;
+  }
+  .forgetpassword-text{
+    font-size: 12px;
+}
+}

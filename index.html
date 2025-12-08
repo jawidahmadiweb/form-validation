@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email validator</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="d-flex justify-content-center align-items-center vh-100">
+        <div class="col-md-5">
+          <div class="border border-secondary p-5 rounded shadow-sm bg-light">
+            <form name="frm1" autocomplete="off" method="post" action="">
+              <div class="d-flex flex-column gap-3">
+                <label for="email">
+                  <input
+                    name="email"
+                    id="email"
+                    placeholder="ایمیل خود را وارد نمایید"
+                    class="form-control"
+                  />
+                  <span class="error-msg d-none" id="email-validate"></span>
+                </label>
+                <label for="password">
+                  <div class="position-relative">
+                    <input
+                      name="password"
+                      type="password"
+                      id="password"
+                      placeholder="رمز عبور خود را وارد نمایید"
+                      class="form-control"
+                      maxlength="10"
+                    />
+                    <span class="error-msg d-none" id="pass-validate"></span>
+                    <span id="showpass">
+                      <img
+                        src="./assets/media/images/eye.svg"
+                        width="20"
+                        height="20"
+                        class="icon-eye"
+                      />
+                      <img
+                        src="./assets/media/images/eye-slash.svg"
+                        width="20"
+                        height="20"
+                        class="icon-eye"
+                      />
+                    </span>
+                  </div>
+                </label>
+                <a href="#forgetpass" class="forgetpassword-text"
+                  >رمز عبور خود را فراموش کرده اید ؟</a
+                >
+                <button type="submit" name="submit" id="submit">ورود</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
